@@ -33,7 +33,7 @@ export default function AccountButton() {
         <TooltipTrigger asChild>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <MenuButton className='xl:h-12 xl:w-32'>
+              <MenuButton className='xl:h-12 xl:w-[min(8rem,8.6vw)]'>
                 {data === null ? <div> Sign In</div> : <User />}
               </MenuButton>
             </DropdownMenuTrigger>

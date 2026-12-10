@@ -1,5 +1,6 @@
 import '@repo/ui/globals.css'
 import { Toaster } from '@repo/ui/sonner'
+import type { Metadata } from 'next'
 import { Fraunces, Inter_Tight, JetBrains_Mono, Space_Grotesk } from 'next/font/google'
 import AppProviders from '~/provider/AppProviders'
 
@@ -33,6 +34,10 @@ const spaceGrotesk = Space_Grotesk({
   display: 'swap',
   preload: false,
 })
+
+export const metadata: Metadata = {
+  title: 'Be Focus',
+}
 
 export default function RootLayout({
   children,

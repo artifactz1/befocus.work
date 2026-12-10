@@ -237,10 +237,19 @@
   transform-origin: center;
 }
 
-/* shrunk to the board's proportions so the card covers no more than the edge of the first digit */
+/* Centred in the space right of the card (.room: 24px inset + 400px wide, so shift by half of
+ * 424px) and shrunk so the digits clear it. The digit row is about 0.77 x 100vw wide at the
+ * largest --timer-scale (25vw digits); it must fit in 100vw - 424px - 2 x 24px gutters, which
+ * needs 0.7 at 1024px and allows 0.8 from 1280px. */
 @media (min-width: 1024px) {
   :global(html[data-room="open"]) .stage {
-    transform: scale(0.8);
+    transform: translateX(212px) scale(0.68);
+  }
+}
+
+@media (min-width: 1280px) {
+  :global(html[data-room="open"]) .stage {
+    transform: translateX(212px) scale(0.8);
   }
 }
 
