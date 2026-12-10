@@ -78,7 +78,7 @@ function AdjustSlot({
               onKeyDown={onKeyDown}
               onContextMenu={e => e.preventDefault()}
               appearance='outline'
-              className={`xl:h-12 xl:w-32 ${touch} ${dimmedLook} ${adjustText} ${tray.holdable} ${hold.held || open ? tray.held : ''}`}
+              className={`xl:h-12 xl:w-[min(8rem,8.6vw)] ${touch} ${dimmedLook} ${adjustText} ${tray.holdable} ${hold.held || open ? tray.held : ''}`}
               data-slot={sign === 1 ? '4' : '1'}
               aria-label={`${word} 1 minute`}
               aria-keyshortcuts={sign === 1 ? '=' : '-'}
@@ -142,7 +142,7 @@ export default function TimerButtons() {
               <MenuButton
                 onClick={skipToPrevSession}
                 appearance='outline'
-                className={`xl:h-12 xl:w-32 ${touch}`}
+                className={`xl:h-12 xl:w-[min(8rem,8.6vw)] ${touch}`}
                 data-slot='1'
                 aria-label='Skip to previous'
               >
@@ -184,7 +184,7 @@ export default function TimerButtons() {
             <MenuButton
               onClick={resetCurrentTime}
               appearance='outline'
-              className={`xl:h-12 xl:w-32 ${touch}`}
+              className={`xl:h-12 xl:w-[min(8rem,8.6vw)] ${touch}`}
               data-slot='3'
               aria-label='Reset time'
               aria-keyshortcuts='R'
@@ -205,7 +205,7 @@ export default function TimerButtons() {
               <MenuButton
                 onClick={skipToNextSession}
                 appearance='outline'
-                className={`xl:h-12 xl:w-32 ${touch}`}
+                className={`xl:h-12 xl:w-[min(8rem,8.6vw)] ${touch}`}
                 data-slot='4'
                 aria-label='Skip to next'
               >
